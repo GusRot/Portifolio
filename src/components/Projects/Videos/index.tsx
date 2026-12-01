@@ -6,7 +6,6 @@ export default function ProjectVideos({
     repository,
     iframe,
     website,
-    result,
 }: ProjectProps) {
     return (
         <li className={`li-${name.class}`}>

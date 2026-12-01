@@ -14,19 +14,6 @@ export default function Projects() {
             },
             repository: "https://github.com/GusRot/Memory-Game",
             website: "https://gusrot.github.io/Memory-Game/",
-            iframe: "rNzJYOP",
-            result: "js%2Cresult",
-        },
-        {
-            name: {
-                name: "Rotta Eats",
-                emoji: "🍕",
-                class: "rotta-eats",
-            },
-            repository: "https://github.com/GusRot/Food-eats",
-            website: "https://gusrot.github.io/Food-eats/",
-            iframe: "KKvXZEZ",
-            result: "js%2Cresult",
         },
         {
             name: {
@@ -36,8 +23,6 @@ export default function Projects() {
             },
             repository: "https://github.com/GusRot/Curriculo-Interativo",
             website: "https://gusrot.github.io/Curriculo-Interativo/",
-            iframe: "OJjmqdR",
-            result: "js%2Cresult",
         },
         {
             name: {
@@ -47,8 +32,6 @@ export default function Projects() {
             },
             repository: "https://github.com/GusRot/RottaFlix---Alura-Challenge",
             website: "https://gusrot.github.io/RottaFlix---Alura-Challenge/",
-            iframe: "qBjoEEG",
-            result: "js%2Cresult",
         },
     ];
 
@@ -61,14 +44,12 @@ export default function Projects() {
                         direction={index % 2 === 0 ? "left" : "right"}
                         damping={0.15}
                         duration={250}
-                        key={proj.iframe}
+                        key={proj.website}
                     >
                         <Project
                             name={proj.name}
                             repository={proj.repository}
                             website={proj.website}
-                            iframe={proj.iframe}
-                            result={proj.result}
                         />
                     </Fade>
                 ))}

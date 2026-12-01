@@ -104,11 +104,6 @@ li a {
     font-size: 23px;
 }
 
-.rotta-eats:hover {
-    color: #741d20;
-    font-weight: 500;
-    font-size: 23px;
-}
 
 .barbearia:hover {
     transition-duration: 0.1s;
@@ -159,17 +154,7 @@ li a {
     font-weight: 490;
 }
 
-.globo:hover {
-    color: #c4160c;
-    font-size: 23px;
-    font-weight: 490;
-}
 
-.travel:hover {
-    color: #00b6c1;
-    font-size: 23px;
-    font-weight: 490;
-}
 
 .to-do:hover {
     color: #0a6dde;

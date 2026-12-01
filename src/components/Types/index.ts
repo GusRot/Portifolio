@@ -6,6 +6,5 @@ export interface ProjectProps {
     };
     repository: string;
     website: string;
-    iframe: string;
-    result: string;
+    iframe?: string;
 }

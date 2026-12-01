@@ -2,15 +2,27 @@ import React from "react";
 import "./style.css";
 
 export default function Header() {
-    const info = ["Gustavo Lira Rotta", "Front-end Developer"];
+    const info = ["Gustavo Lira Rotta", "Adobe Commerce Developer"];
     const socials = [
         {
+            name: "LinkedIn",
             href: "https://www.linkedin.com/in/gustavo-rotta-6447b0163/",
-            src: `https://bn02pap001files.storage.live.com/y4m_Ri3eR6easoEnW3UXmgIQ1WBQzEKn9Zsw8wAMiGXxAeAnw_dxK-sZt8oFaE7BL_vvCiDPicxEiXISPHarldQRQPHitcr93ePugoKk6lrG4flWEegt8rkwuXYbpkviDe87GsleO-o8cO1Jq8yWLZX82oIFBKKWTHLd3Ne0ExQTQtTcNq1GFoqSmEMe1VyG_jz?width=450&height=428&cropmode=none`,
+            src: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg",
         },
         {
+            name: "GitHub",
             href: "https://github.com/GusRot",
-            src: `https://bn02pap001files.storage.live.com/y4mVC0A3iF0KCRf-zBzqS-BPqgD8cYvrdaz7CrYemGskn9O7TwRRQ01It0M49nC4zNywbVljstasZ_v75Xbsrf8Y9fkeqxAMFJisTy0_8V13jfblNvCXmZUOumpvvMukoMc-jvjwsbcW09-SPw_dfZkq1KDevTOdurOCI_J8aoUPkXjVVGEj9A-7fklnnLfBnUn?width=450&height=428&cropmode=none`,
+            src: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg",
+        },
+    ];
+    const certifications = [
+        {
+            name: "Adobe Certified Expert - Adobe Commerce Front-End Developer",
+            href: "https://certification.adobe.com/credential/verify/9541bca3-b1f2-431a-8c9b-3bd92fa1984f",
+        },
+        {
+            name: "Adobe Certified Professional - Adobe Commerce Developer",
+            href: "https://certification.adobe.com/credential/verify/b201e6a2-673a-4bcb-b6dc-7f803c30f55f",
         },
     ];
 
@@ -30,32 +42,31 @@ export default function Header() {
                     <h1>{info[0]}</h1>
                     <p>{info[1]}</p>
 
-                    {socials.map((social, index) => (
-                        <p key={index + "socials"}>
-                            <a href={social.href} target="blank">
+                    {socials.map((social) => (
+                        <p key={social.name}>
+                            <a href={social.href} target="_blank" rel="noreferrer">
                                 <img
                                     className="logo"
                                     src={social.src}
-                                    alt="midias"
+                                    alt={social.name}
                                 />
                             </a>
                         </p>
                     ))}
-                    <p className="certification">
-                        <a
-                            href="https://1drv.ms/b/s!AvtEm98X2cVanssS264BUFuZE7mSLg?e=iF5qDp"
-                            target="blank"
-                        >
-                            Adobe Certified Expert Front-End Developer - Adobe
-                            Commerce
-                        </a>
-                    </p>
+                    {certifications.map((certification) => (
+                        <p className="certification" key={certification.href}>
+                            <a href={certification.href} target="_blank" rel="noreferrer">
+                                {certification.name}
+                            </a>
+                        </p>
+                    ))}
                 </div>
                 <div className="info-resume">
                     <p>
                         <a
                             href="https://gusrot.github.io/Curriculo-Interativo/pages/ingles.html"
-                            target="blank"
+                            target="_blank"
+                            rel="noreferrer"
                         >
                             RESUME
                         </a>

@@ -3,7 +3,7 @@ import "../Project/style.css";
 import { Link } from "react-router-dom";
 import { Fade } from "react-awesome-reveal";
 import ProjectVideos from "../Videos";
-import ProjectReact from "./ProjectReact";
+import Project from "../Project";
 
 export default function ProjectsReact() {
     const react = [
@@ -14,8 +14,7 @@ export default function ProjectsReact() {
                 class: "webjump",
             },
             repository: "https://github.com/GusRot/clothes-ecommerce",
-            website: "clothes-ecommerce.vercel.app",
-            iframe: "clothes-ecommerce-tsryp",
+            website: "https://clothes-ecommerce.vercel.app",
         },
         {
             name: {
@@ -24,8 +23,7 @@ export default function ProjectsReact() {
                 class: "dt-money",
             },
             repository: "https://github.com/GusRot/DTMoney",
-            website: "dt-money-gusrot.vercel.app",
-            iframe: "intelligent-banach-kwln7",
+            website: "https://dt-money-gusrot.vercel.app",
         },
         {
             name: {
@@ -35,17 +33,6 @@ export default function ProjectsReact() {
             },
             repository: "https://github.com/GusRot/To-Do-List",
             website: "https://to-do-list-gusrot.vercel.app/",
-            iframe: "to-do-list-5bnfq",
-        },
-        {
-            name: {
-                name: "Travel",
-                emoji: "⛺",
-                class: "travel",
-            },
-            repository: "https://github.com/GusRot/Travel-Places",
-            website: "travel-places.vercel.app",
-            iframe: "vigorous-nightingale-gdqfl",
         },
         {
             name: {
@@ -54,8 +41,7 @@ export default function ProjectsReact() {
                 class: "forms",
             },
             repository: "https://github.com/GusRot/Form-Data",
-            website: "form-data-gusrot.vercel.app",
-            iframe: "cold-dust-yj339",
+            website: "https://form-data-gusrot.vercel.app",
         },
     ];
 
@@ -98,16 +84,13 @@ export default function ProjectsReact() {
 
             <ul>
                 {video.map((proj) => (
-                    <>
-                        <ProjectVideos
-                            name={proj.name}
-                            repository={proj.repository}
-                            website={proj.website}
-                            iframe={proj.iframe}
-                            result=""
-                            key={proj.iframe}
-                        />
-                    </>
+                    <ProjectVideos
+                        name={proj.name}
+                        repository={proj.repository}
+                        website={proj.website}
+                        iframe={proj.iframe}
+                        key={proj.iframe}
+                    />
                 ))}
             </ul>
 
@@ -118,14 +101,12 @@ export default function ProjectsReact() {
                         direction={index % 2 === 0 ? "left" : "right"}
                         damping={0.15}
                         duration={250}
-                        key={proj.iframe}
+                        key={proj.website}
                     >
-                        <ProjectReact
+                        <Project
                             name={proj.name}
                             repository={proj.repository}
                             website={proj.website}
-                            iframe={proj.iframe}
-                            result=""
                         />
                     </Fade>
                 ))}
