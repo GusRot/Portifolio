@@ -45,53 +45,32 @@ export default function ProjectsReact() {
         },
     ];
 
-    const video = [
-        {
-            name: {
-                name: "e-commerce",
-                emoji: "🏢",
-                class: "e-commerce",
-            },
-            repository: "https://github.com/GusRot/e-commerce",
-            website: "https://github.com/GusRot/e-commerce",
-            iframe: "https://www.youtube.com/embed/So8afPRb9TU",
+    const video = {
+        name: {
+            name: "e-commerce",
+            emoji: "🏢",
+            class: "e-commerce",
         },
-        {
-            name: {
-                name: "magento-styles",
-                emoji: "⚔",
-                class: "magento-styles",
-            },
-            repository: "https://github.com/GusRot/Magento-Styles",
-            website: "https://github.com/GusRot/Magento-Styles",
-            iframe: "https://www.youtube.com/embed/vqYf1iDuWT0",
-        },
-        {
-            name: {
-                name: "magento-theme",
-                emoji: "⛟",
-                class: "magento-theme",
-            },
-            repository: "https://github.com/GusRot/Magento-theme",
-            website: "https://github.com/GusRot/Magento-theme",
-            iframe: "https://www.youtube.com/embed/91P7wj8-Lzw",
-        },
-    ];
+        repository: "https://github.com/GusRot/e-commerce",
+        website: "https://github.com/GusRot/e-commerce",
+        videos: [
+            { title: "e-commerce", src: "https://www.youtube.com/embed/So8afPRb9TU" },
+            { title: "magento-styles", src: "https://www.youtube.com/embed/vqYf1iDuWT0" },
+            { title: "magento-theme", src: "https://www.youtube.com/embed/91P7wj8-Lzw" },
+        ],
+    };
 
     return (
         <main className="projetos">
             <h2>My Projects</h2>
 
             <ul>
-                {video.map((proj) => (
-                    <ProjectVideos
-                        name={proj.name}
-                        repository={proj.repository}
-                        website={proj.website}
-                        iframe={proj.iframe}
-                        key={proj.iframe}
-                    />
-                ))}
+                <ProjectVideos
+                    name={video.name}
+                    repository={video.repository}
+                    website={video.website}
+                    videos={video.videos}
+                />
             </ul>
 
             <ul id="style">
@@ -115,7 +94,7 @@ export default function ProjectsReact() {
                 <Link to="/pag2">
                     <button>Next Page</button>
                 </Link>
-                <span>pag 1 / 3</span>
+                <span>pag 1 / 2</span>
             </div>
         </main>
     );

@@ -4,6 +4,7 @@
     border: 0.2px solid;
     border-radius: 8px;
     margin-bottom: 15px;
+    background-color: #fff;
 }
 
 a {
@@ -92,11 +93,6 @@ li a {
     opacity: 1;
 }
 
-.rottaflix:hover {
-    color: rgb(226, 25, 25);
-    font-weight: 490;
-    font-size: 23px;
-}
 
 .memory-game:hover {
     color: rgba(156, 141, 141, 1);
@@ -105,12 +101,6 @@ li a {
 }
 
 
-.barbearia:hover {
-    transition-duration: 0.1s;
-    color: var(--background);
-    font-size: 22.8px;
-    font-weight: 490;
-}
 
 .instagram:hover {
     color: #f11670;
@@ -118,17 +108,7 @@ li a {
     font-weight: 490;
 }
 
-.magento-styles:hover {
-    color: #ffd16b;
-    font-size: 23px;
-    font-weight: 490;
-}
 
-.magento-theme:hover {
-    color: #14214e;
-    font-size: 23px;
-    font-weight: 490;
-}
 
 .e-commerce:hover {
     color: grey;
@@ -191,4 +171,24 @@ button {
 
 button:hover {
     background-color: var(--base-color-opacity);
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.video-grid iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+    .video-grid {
+        grid-template-columns: 1fr;
+    }
 }

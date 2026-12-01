@@ -26,12 +26,30 @@ export default function Projects() {
         },
         {
             name: {
-                name: "RottaFlix",
-                emoji: "🎬",
-                class: "rottaflix",
+                name: "Mentalist",
+                emoji: "🧠",
+                class: "mentalist",
             },
-            repository: "https://github.com/GusRot/RottaFlix---Alura-Challenge",
-            website: "https://gusrot.github.io/RottaFlix---Alura-Challenge/",
+            repository: "https://github.com/GusRot/Mentalist---Imersao-Dev",
+            website: "https://gusrot.github.io/Mentalist---Imersao-Dev/",
+        },
+        {
+            name: {
+                name: "MyInstagram",
+                emoji: "📷",
+                class: "instagram",
+            },
+            repository: "https://github.com/GusRot/My-Instagram",
+            website: "https://gusrot.github.io/My-Instagram/",
+        },
+        {
+            name: {
+                name: "Cracha de Identificação",
+                emoji: "🖖🏻",
+                class: "cracha",
+            },
+            repository: "https://github.com/GusRot/Cracha",
+            website: "https://gusrot.github.io/Cracha/",
         },
     ];
 
@@ -60,11 +78,8 @@ export default function Projects() {
                     <Link to="/">
                         <button>Back to start</button>
                     </Link>
-                    <Link to="/pag3">
-                        <button>Next Page</button>
-                    </Link>
                 </div>
-                <span>pag 2 / 3</span>
+                <span>pag 2 / 2</span>
             </div>
         </main>
     );
